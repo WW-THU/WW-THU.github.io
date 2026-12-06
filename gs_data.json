@@ -1,0 +1,77 @@
+{
+  "name": "Wei Wang",
+  "scholar_id": "U43mxM0AAAAJ",
+  "citedby": 55,
+  "citedby5y": 55,
+  "hindex": 5,
+  "hindex5y": 5,
+  "i10index": 3,
+  "i10index5y": 3,
+  "publications": {
+    "U43mxM0AAAAJ:qjMakFHDy7sC": {
+      "author_pub_id": "U43mxM0AAAAJ:qjMakFHDy7sC",
+      "bib": {
+        "title": "Detection of Sleep Apnea-Hypopnea Events Using Millimeter-wave Radar and Pulse Oximeter",
+        "pub_year": "2024"
+      },
+      "num_citations": 13
+    },
+    "U43mxM0AAAAJ:u5HHmVD_uO8C": {
+      "author_pub_id": "U43mxM0AAAAJ:u5HHmVD_uO8C",
+      "bib": {
+        "title": "Millimetre‐wave radar‐based spirometry for the preliminary diagnosis of chronic obstructive pulmonary disease",
+        "pub_year": "2023"
+      },
+      "num_citations": 11
+    },
+    "U43mxM0AAAAJ:2osOgNQ5qMEC": {
+      "author_pub_id": "U43mxM0AAAAJ:2osOgNQ5qMEC",
+      "bib": {
+        "title": "Deep learning-based automated diagnosis of obstructive sleep apnea and sleep stage classification in children using millimeter-wave radar and pulse oximeter",
+        "pub_year": "2025"
+      },
+      "num_citations": 10
+    },
+    "U43mxM0AAAAJ:Y0pCki6q_DkC": {
+      "author_pub_id": "U43mxM0AAAAJ:Y0pCki6q_DkC",
+      "bib": {
+        "title": "Fusion of Millimeter-wave Radar and Pulse Oximeter Data for Low-burden Screening of Sleep Apnea-Hypopnea Syndrome",
+        "pub_year": "2026"
+      },
+      "num_citations": 8
+    },
+    "U43mxM0AAAAJ:d1gkVwhDpl0C": {
+      "author_pub_id": "U43mxM0AAAAJ:d1gkVwhDpl0C",
+      "bib": {
+        "title": "基于毫米波雷达微动信号和脉搏波数据融合的睡眠呼吸暂停低通气综合征筛查技术",
+        "pub_year": "2025"
+      },
+      "num_citations": 5
+    },
+    "U43mxM0AAAAJ:UeHWp8X0CEIC": {
+      "author_pub_id": "U43mxM0AAAAJ:UeHWp8X0CEIC",
+      "bib": {
+        "title": "Validation of a low-load monitoring system based on millimeter-wave radar and pulse oximetry vs. polysomnography for obstructive sleep apnea diagnosis",
+        "pub_year": "2025"
+      },
+      "num_citations": 4
+    },
+    "U43mxM0AAAAJ:u-x6o8ySG0sC": {
+      "author_pub_id": "U43mxM0AAAAJ:u-x6o8ySG0sC",
+      "bib": {
+        "title": "Diagnosis of obstructive sleep apnea by a new radar device: a parallel controlled study evaluating agreement with polysomnographic monitoring",
+        "pub_year": "2024"
+      },
+      "num_citations": 4
+    },
+    "U43mxM0AAAAJ:Tyk-4Ss8FVUC": {
+      "author_pub_id": "U43mxM0AAAAJ:Tyk-4Ss8FVUC",
+      "bib": {
+        "title": "Classification of Mental Disorders based on the Fusion of Millimeter-wave Radar and Photoplethysmography Signals",
+        "pub_year": "2025"
+      },
+      "num_citations": 0
+    }
+  },
+  "updated": "2026-12-06T16:57:04.485629+00:00"
+}
